@@ -1,12 +1,14 @@
 # James Maes
 
-CTO at Greater Goods and [Me.Health](https://www.me.health).
-Founder of [QRun-IO](https://qrun.io). Software engineer at heart.
+At Greater Goods and [Me.Health](https://www.me.health), I lead the team that
+connects home medical devices to the systems clinicians use. I started
+[QRun-IO](https://qrun.io), where we build tools for business applications.
 
-My work spans product direction, architecture, and engineering leadership.
-A recurring interest is making complex systems easier to build, understand,
-and maintain. The projects here include application frameworks, shared tooling,
-desktop apps, and ongoing experiments.
+I also wanted music that would keep playing while I coded. That turned into
+[Unda22](https://unda22.com/), a Windows player that makes music offline.
+Then I started wondering what the meters on the screen would look like on
+my desk. You can see the [hardware designs](https://unda22.com/hardware)
+and try arranging the modules yourself.
 
 ## Projects and tools
 
